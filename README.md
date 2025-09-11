@@ -7,3 +7,12 @@ Repository contains all C programs
 - python
 - C
 - C++
+
+
+# Heading Example
+
+My name is **Ibraheem** and i am studying in *Fast University*.  
+Here’s ~strikethrough text~.  
+
+## Code Block Example
+```bash
